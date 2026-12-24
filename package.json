@@ -4,7 +4,7 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "node --test server.test.js voip/test/*.test.js",
+    "test": "node --test server.test.js shop-day.test.js config.test.js page.test.js voip/test/*.test.js",
     "voip:migrate": "node voip/migrate.js",
     "voip:seed": "node voip/seed.js",
     "voip:backfill": "node voip/backfill.js"
